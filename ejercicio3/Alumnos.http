@@ -1,0 +1,36 @@
+@url = http://localhost:3000
+
+
+### Obtener todos los alumnos
+GET {{url}}/alumnos
+
+### Obtener un alumno por ID
+GET {{url}}/alumnos/1
+
+### Crear un nuevo alumno
+POST {{url}}/alumnos
+Content-Type: application/json
+
+{
+  "nombre": "Pablo Perez",
+  "materia_id": 4,
+  "nota1": -1,
+  "nota2": 0,
+  "nota3": 9
+}
+
+### Actualizar un alumno existente
+PUT {{url}}/alumnos/3
+Content-Type: application/json
+
+{
+  "nombre": "Matias Fernandez",
+  "materia_id": 3,
+  "nota1": 4,
+  "nota2": 6,
+  "nota3": 10
+
+}
+
+### Eliminar un alumno
+DELETE {{url}}/alumnos/3
